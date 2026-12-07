@@ -1,6 +1,6 @@
 title: Fan Lab
-subtitle: facilitators and neural image lab
-description: "A GitHub Pages Jekyll archive inspired by academic people and year-archive layouts."
+subtitle: NeuroDMRI · Computational Diffusion MRI & Neuroimage Computing
+description: "Fan's Lab (NeuroDMRI), led by Prof. Fan Zhang at UESTC, develops AI methods and open-source software for computational diffusion MRI, tractography, and brain white matter analysis."
 url: "https://coco-0428.github.io"
 baseurl: "/fan-lab"
 lang: en
@@ -9,11 +9,11 @@ markdown: kramdown
 permalink: /:categories/:title/
 
 author:
-  name: Elon Musk
-  role: Entrepreneur, engineer, product architect
-  avatar: "https://upload.wikimedia.org/wikipedia/commons/8/85/Elon_Musk_Royal_Society_%28crop1%29.jpg"
-  bio: "Public archive-style homepage covering education, companies, milestones, core operators, and operating rules."
-  location: "Global"
+  name: Fan Zhang
+  role: Professor and doctoral supervisor, SICE, UESTC
+  avatar: "/assets/img/fan-zhang.webp"
+  bio: "Fan's Lab (NeuroDMRI) at the University of Electronic Science and Technology of China (UESTC), focusing on AI methods and open-source software for computational diffusion MRI and brain white matter analysis."
+  location: "Chengdu, China"
 
 exclude:
   - README.md

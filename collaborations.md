@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Collaborations"
-description: "Shareholder and investor snapshots for Tesla, SpaceX, and X.com."
+description: "Academic, clinical, and open-source neuroimaging collaborations of Fan's Lab (NeuroDMRI)."
 permalink: /collaborations/
 ---
 

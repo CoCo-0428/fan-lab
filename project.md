@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Project"
-description: "Project families grouped like a research lab portfolio."
+description: "Open-source neuroimaging software platforms and core research directions at Fan's Lab (NeuroDMRI)."
 permalink: /project/
 ---
 

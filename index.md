@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Fan Lab"
-description: "A concise academic-style archive about Elon Musk's teams, milestones, and operating rules."
+description: "Fan's Lab (NeuroDMRI), led by Prof. Fan Zhang at UESTC, develops AI methods and open-source software for computational diffusion MRI, tractography, and brain white matter analysis."
 permalink: /
 ---
 
@@ -28,13 +28,13 @@ permalink: /
   </div>
 
   <div class="home-intro intro-single">
-    <p>The Neuralink Brain Interface Group focuses on computational methods for turning neural and biosignal data into useful measurements, spanning high-resolution brain recordings, real-time spike sorting, robotic kinematics, sensory feedback models, and clinically guided engineering. Led by Elon Musk, this archive highlights how interdisciplinary teams connect neurosurgery, computer science, electrical engineering, rehabilitation medicine, and AI to convert frontier ideas into testable systems and public milestones.</p>
+    <p>Fan's Lab (NeuroDMRI), led by Prof. Fan Zhang at the School of Information and Communication Engineering, University of Electronic Science and Technology of China (UESTC), focuses on artificial intelligence methods and open-source software for computational diffusion MRI, tractography, and brain white matter analysis. Our work spans tissue microstructure modeling, T1-free brain anatomy reconstruction, cross-population white matter atlases, and clinical applications in brain development, brain disorders, and neurosurgery.</p>
   </div>
 </section>
 
 <section class="news-section">
   <p class="section-kicker">Latest News</p>
-  <h2>Recent public themes to watch</h2>
+  <h2>Recent highlights from Fan's Lab</h2>
   <div class="news-grid">
     {% for item in site.data.home.latest_news %}
       <article class="news-card">

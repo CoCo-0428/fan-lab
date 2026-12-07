@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
     results.replaceChildren();
     if (!normalized) return;
 
-    const index = window.MUSK_ARCHIVE_INDEX || [];
+    const index = window.FANLAB_SEARCH_INDEX || [];
     const matches = index.filter((item) => `${item.title} ${item.section} ${item.text}`.toLowerCase().includes(normalized));
 
     if (!matches.length) {

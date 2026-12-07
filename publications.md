@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Publications"
-description: "Reverse chronological works, companies, and public milestones."
+description: "Reverse chronological list of 220 publications from Fan's Lab (NeuroDMRI), 2013–2026."
 permalink: /publications/
 ---
 
@@ -11,7 +11,7 @@ permalink: /publications/
       <time>{{ item.year }}</time>
       <div>
         <p class="tag">{{ item.type }}</p>
-        <h2>{{ item.title }}</h2>
+        <h2>{% if item.url %}<a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h2>
         <p>{{ item.summary }}</p>
       </div>
     </article>

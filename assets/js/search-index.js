@@ -1,6 +1,12 @@
 ---
 ---
-window.MUSK_ARCHIVE_INDEX = [
+window.FANLAB_SEARCH_INDEX = [
+  {
+    title: "Fan Zhang (张帆)",
+    section: "People",
+    text: "Principal Investigator Professor UESTC SICE Harvard Medical School Brigham and Women's Hospital computational diffusion MRI tractography SlicerDMRI Ant InTech Award",
+    url: "{{ '/people/' | relative_url }}"
+  },
   {% for item in site.data.posts_timeline %}
   {
     title: {{ item.title | jsonify }},
@@ -31,7 +37,7 @@ window.MUSK_ARCHIVE_INDEX = [
   {
     title: {{ item.title | jsonify }},
     section: "Publications",
-    text: {{ item.type | append: ' ' | append: item.summary | jsonify }},
+    text: {{ item.year | append: ' ' | append: item.type | append: ' ' | append: item.summary | jsonify }},
     url: "{{ '/publications/' | relative_url }}"
   },
   {% endfor %}
@@ -39,16 +45,8 @@ window.MUSK_ARCHIVE_INDEX = [
   {
     title: {{ item.name | jsonify }},
     section: "People",
-    text: {{ item.role | append: ' ' | append: item.company | append: ' ' | append: item.achievements | append: ' ' | append: item.contact | jsonify }},
+    text: {{ item.role | append: ' ' | append: item.company | append: ' ' | append: item.university | append: ' ' | append: item.contact | jsonify }},
     url: "{{ '/people/' | relative_url }}"
-  },
-  {% endfor %}
-  {% for item in site.data.teaching.principles %}
-  {
-    title: {{ item.title | jsonify }},
-    section: "Teaching",
-    text: {{ item.body | jsonify }},
-    url: "{{ '/teaching/' | relative_url }}"
   }{% unless forloop.last %},{% endunless %}
   {% endfor %}
 ];

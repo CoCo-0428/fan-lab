@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Teaching"
-description: "Operating principles, company rules, and repeatable engineering methods."
+description: "Research principles, mentorship, and graduate admission information at Fan's Lab (NeuroDMRI), UESTC."
 permalink: /teaching/
 ---
 
@@ -16,7 +16,7 @@ permalink: /teaching/
 </section>
 
 <section class="rules">
-  <h2>Company Rules</h2>
+  <h2>Lab &amp; Admission Guidelines</h2>
   <ol>
     {% for rule in site.data.teaching.rules %}
       <li>{{ rule }}</li>

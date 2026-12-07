@@ -1,14 +1,16 @@
-# Elon Musk Archive
+# Fan Lab (NeuroDMRI)
 
-A public GitHub Pages + Jekyll static website inspired by academic archive and people pages.
+Official GitHub Pages + Jekyll static website for **Fan's Lab (NeuroDMRI)**, led by Prof. Fan Zhang at the School of Information and Communication Engineering, University of Electronic Science and Technology of China (UESTC).
 
 ## Pages
 
-- `Publications`: reverse chronological milestones and public achievements.
-- `People`: simplified team-style portraits and short biographies.
-- `Posts`: education and work timeline.
-- `Teaching`: operating principles and company rules.
-- `Search`: lightweight front-end search overlay.
+- `Home`: Lab moments photo carousel, overview, and recent highlights.
+- `Publications`: Reverse chronological archive of 220 publications (2013–2026).
+- `People`: Principal Investigator Prof. Fan Zhang and lab member profiles.
+- `Project`: Open-source neuroimaging software platforms (SlicerDSpace, dMRI-Agent, SlicerDMRI, WMA) and research directions.
+- `Collaborations`: Academic, clinical, and open-source neuroimaging collaborations and public atlases.
+- `News`: Awards, invited talks, flagship publications, and lab milestones.
+- `Search`: Lightweight front-end search overlay.
 
 ## Local Preview
 
