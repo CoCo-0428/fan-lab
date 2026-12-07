@@ -30,7 +30,6 @@ try {
   $project = Get-Content "_test_site/project/index.html" -Raw -Encoding UTF8
   $publications = Get-Content "_test_site/publications/index.html" -Raw -Encoding UTF8
   $collaborations = Get-Content "_test_site/collaborations/index.html" -Raw -Encoding UTF8
-  $news = Get-Content "_test_site/news/index.html" -Raw -Encoding UTF8
   $searchJs = Get-Content "_test_site/assets/js/search.js" -Raw -Encoding UTF8
   $searchIndex = Get-Content "_test_site/assets/js/search-index.js" -Raw -Encoding UTF8
   $mainCss = Get-Content "assets/css/main.css" -Raw -Encoding UTF8
@@ -103,9 +102,8 @@ try {
   Assert-Contains $collaborations 'ORG Whole-Brain White Matter Atlas' "Collaborations page should include ORG Atlas."
   Assert-Contains $collaborations 'class="shareholder-avatar"' "Collaborations should preserve CoCo avatar card layout."
 
-  Assert-Contains $news '<h1>News</h1>' "News page heading should be News."
-  Assert-Contains $news 'Ant InTech' "News page should include 2025 Ant InTech Award."
-  Assert-Contains $news 'MICCAI 2026' "News page should include MICCAI 2026 keynote & papers."
+  Assert-NotContains $homepage '/news/' "Navigation should not link to the removed News page."
+  Assert-Contains $homepage 'href="/fan-lab/"' "Navigation should include a Home link pointing to the site root."
 
   Assert-Contains $people 'Fan Zhang' "People page PI should be Prof. Fan Zhang."
   Assert-Contains $people 'assets/img/fan-zhang.webp' "People page PI should use local fan-zhang.webp."
@@ -116,11 +114,10 @@ try {
 
   Assert-Contains $searchJs 'window.FANLAB_SEARCH_INDEX' "Search script should use FANLAB_SEARCH_INDEX."
   Assert-Contains $searchIndex 'window.FANLAB_SEARCH_INDEX' "Search index should define FANLAB_SEARCH_INDEX."
-  Assert-Contains $searchIndex 'section: "News"' "Search index should use News label."
   Assert-Contains $searchIndex 'section: "Project"' "Search index should include projects."
   Assert-Contains $searchIndex 'section: "Collaborations"' "Search index should include collaborations."
 
-  $allBuiltText = $homepage + $people + $project + $publications + $collaborations + $news + $searchJs + $searchIndex
+  $allBuiltText = $homepage + $people + $project + $publications + $collaborations + $searchJs + $searchIndex
   $forbidden = @(
     'Elon Musk', 'Gwynne Shotwell', 'Tom Zhu', 'Vaibhav Taneja',
     'Steve Davis', 'Shivon Zilis', 'Drew Baglino', 'BlackRock',

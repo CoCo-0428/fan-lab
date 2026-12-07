@@ -7,14 +7,6 @@ window.FANLAB_SEARCH_INDEX = [
     text: "Principal Investigator Professor UESTC SICE Harvard Medical School Brigham and Women's Hospital computational diffusion MRI tractography SlicerDMRI Ant InTech Award",
     url: "{{ '/people/' | relative_url }}"
   },
-  {% for item in site.data.posts_timeline %}
-  {
-    title: {{ item.title | jsonify }},
-    section: "News",
-    text: {{ item.stage | append: ' ' | append: item.setback | append: ' ' | append: item.encouragement | append: ' ' | append: item.note | jsonify }},
-    url: "{{ '/news/' | relative_url }}"
-  },
-  {% endfor %}
   {% for item in site.data.projects %}
   {
     title: {{ item.title | jsonify }},
